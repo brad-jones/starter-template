@@ -2,6 +2,14 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v0.5.63](https://github.com/brad-jones/starter-template/compare/48fc0c8825675848b770566fe2eb2571596af6cf..v0.5.63) - 2026-11-29
+#### Miscellaneous Chores
+- (**deps**) update dependency csharpier to v1.4.2 - ([a11a034](https://github.com/brad-jones/starter-template/commit/a11a034e1724a97408d9460684da17e44d5ce2c3)) - brads-renovate-bot[bot]
+- (**deps**) update renovatebot/github-action action to v48 - ([b82aa6a](https://github.com/brad-jones/starter-template/commit/b82aa6a398ce40bde5b2c2e355cb70bedd06b80e)) - brads-renovate-bot[bot]
+- (**deps**) update pixi - ([48fc0c8](https://github.com/brad-jones/starter-template/commit/48fc0c8825675848b770566fe2eb2571596af6cf)) - brad-jones
+
+- - -
+
 ## [v0.5.62](https://github.com/brad-jones/starter-template/compare/9d346ba560fe2887452ce9a147becd87d4025ace..v0.5.62) - 2026-11-27
 #### Miscellaneous Chores
 - (**deps**) update renovatebot/github-action action to v47 - ([2f5070b](https://github.com/brad-jones/starter-template/commit/2f5070bd0a6603bef5092cb8e5c63794a8833a93)) - brads-renovate-bot[bot]
