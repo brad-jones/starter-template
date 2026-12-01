@@ -2,6 +2,12 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v0.5.64](https://github.com/brad-jones/starter-template/compare/ae055b688441f100c2730be22f533a71e58b4d2e..v0.5.64) - 2026-12-01
+#### Miscellaneous Chores
+- (**deps**) update renovatebot/github-action action to v48.0.1 - ([ae055b6](https://github.com/brad-jones/starter-template/commit/ae055b688441f100c2730be22f533a71e58b4d2e)) - brads-renovate-bot[bot]
+
+- - -
+
 ## [v0.5.63](https://github.com/brad-jones/starter-template/compare/48fc0c8825675848b770566fe2eb2571596af6cf..v0.5.63) - 2026-11-29
 #### Miscellaneous Chores
 - (**deps**) update dependency csharpier to v1.4.2 - ([a11a034](https://github.com/brad-jones/starter-template/commit/a11a034e1724a97408d9460684da17e44d5ce2c3)) - brads-renovate-bot[bot]
