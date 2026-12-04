@@ -2,6 +2,12 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v0.5.67](https://github.com/brad-jones/starter-template/compare/87e2304f53013a2e84ab51d43dcab6225cc75cc6..v0.5.67) - 2026-12-04
+#### Miscellaneous Chores
+- (**deps**) update pixi - ([87e2304](https://github.com/brad-jones/starter-template/commit/87e2304f53013a2e84ab51d43dcab6225cc75cc6)) - brad-jones
+
+- - -
+
 ## [v0.5.66](https://github.com/brad-jones/starter-template/compare/0ca55f86bb4e889c3ee89127eb93c12498f51db1..v0.5.66) - 2026-12-03
 #### Miscellaneous Chores
 - (**deps**) update pixi - ([0ca55f8](https://github.com/brad-jones/starter-template/commit/0ca55f86bb4e889c3ee89127eb93c12498f51db1)) - brad-jones
