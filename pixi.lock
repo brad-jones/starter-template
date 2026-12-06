@@ -118,6 +118,7 @@ packages:
   sha256: c96b49d332cfa79c8aa86591a143dce2ed4bd111f5eafa7e57a4aad8a84ab5ef
   md5: 6657ed07ef45662878e18e4259790246
   license: Apache-2.0
+  license_family: APACHE
   run_exports: {}
   size: 13861038
   timestamp: 1796407005349
@@ -166,6 +167,7 @@ packages:
   - libstdcxx >=15
   - openssl >=3.5.10,<4.0a0
   license: MIT
+  license_family: MIT
   run_exports:
     weak:
     - krb5 >=1.22.3,<1.23.0a0
