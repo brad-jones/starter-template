@@ -2,6 +2,13 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v0.5.70](https://github.com/brad-jones/starter-template/compare/268767c8dbbb24a55abe89408ae191584f1c42ad..v0.5.70) - 2026-12-07
+#### Miscellaneous Chores
+- (**deps**) update renovatebot/github-action action to v48.0.2 - ([0d7d87e](https://github.com/brad-jones/starter-template/commit/0d7d87e226086b139696258d32864e0fcd9154f8)) - brads-renovate-bot[bot]
+- (**deps**) update pixi - ([268767c](https://github.com/brad-jones/starter-template/commit/268767c8dbbb24a55abe89408ae191584f1c42ad)) - brad-jones
+
+- - -
+
 ## [v0.5.69](https://github.com/brad-jones/starter-template/compare/121f63c2d726b85d4cfa9b57e004426651c1a71c..v0.5.69) - 2026-12-06
 #### Miscellaneous Chores
 - (**deps**) update pixi - ([121f63c](https://github.com/brad-jones/starter-template/commit/121f63c2d726b85d4cfa9b57e004426651c1a71c)) - brad-jones
