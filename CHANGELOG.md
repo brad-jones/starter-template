@@ -2,6 +2,13 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v0.5.72](https://github.com/brad-jones/starter-template/compare/8286b7997c622028894a72faf664d99b103feeca..v0.5.72) - 2026-12-10
+#### Miscellaneous Chores
+- (**deps**) update dependency dotnet-sdk to v11.0.101 - ([7a260af](https://github.com/brad-jones/starter-template/commit/7a260afde4c9dbfd0364c0d4c50f52cea48748d7)) - brads-renovate-bot[bot]
+- (**deps**) update pixi - ([8286b79](https://github.com/brad-jones/starter-template/commit/8286b7997c622028894a72faf664d99b103feeca)) - brad-jones
+
+- - -
+
 ## [v0.5.71](https://github.com/brad-jones/starter-template/compare/71587dd3fa7027443172959839122d1498336329..v0.5.71) - 2026-12-09
 #### Miscellaneous Chores
 - (**deps**) update pixi - ([71587dd](https://github.com/brad-jones/starter-template/commit/71587dd3fa7027443172959839122d1498336329)) - brad-jones
