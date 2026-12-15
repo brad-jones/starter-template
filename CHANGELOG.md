@@ -2,6 +2,12 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v0.5.76](https://github.com/brad-jones/starter-template/compare/f9d1576cfbc83bb1d0affcac18bc680db5ad7515..v0.5.76) - 2026-12-15
+#### Miscellaneous Chores
+- (**deps**) update pixi - ([f9d1576](https://github.com/brad-jones/starter-template/commit/f9d1576cfbc83bb1d0affcac18bc680db5ad7515)) - brad-jones
+
+- - -
+
 ## [v0.5.75](https://github.com/brad-jones/starter-template/compare/033ac1d8acf49b0cb908d872303d6e4495fe1572..v0.5.75) - 2026-12-14
 #### Miscellaneous Chores
 - (**deps**) update dependency csharpier to v1.4.3 - ([531695a](https://github.com/brad-jones/starter-template/commit/531695a1736443621df500defa031593e83ab4bb)) - brads-renovate-bot[bot]
