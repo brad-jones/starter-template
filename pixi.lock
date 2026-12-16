@@ -56,7 +56,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/noarch/tzdata-2026e-h5d301ff_0.conda
       - conda: https://prefix.dev/brads-forge/linux-64/apm-0.28.0-h81b34b9_0.conda
       - conda: https://prefix.dev/brads-forge/linux-64/cocogitto-7.0.0-h81b34b9_2.conda
-      - conda: https://prefix.dev/brads-forge/linux-64/copilot-cli-1.0.126-h81b34b9_1.conda
+      - conda: https://prefix.dev/brads-forge/linux-64/copilot-cli-1.0.127-h81b34b9_1.conda
       - conda: https://prefix.dev/brads-forge/linux-64/deno-2.9.9-h81b34b9_4.conda
       - conda: https://prefix.dev/brads-forge/linux-64/dotnetup-0.5.2-hcc556be_0.conda
       - conda: https://prefix.dev/brads-forge/linux-64/dprint-0.56.1-h81b34b9_3.conda
@@ -634,13 +634,13 @@ packages:
   run_exports: {}
   size: 3154632
   timestamp: 1772686964029
-- conda: https://prefix.dev/brads-forge/linux-64/copilot-cli-1.0.126-h81b34b9_1.conda
-  sha256: 77b7ee69a73d7ff1303c51b930d099b78ad3e26d873321614eaf2dd4716829b5
-  md5: 4c3faf7ef7c6c073b8bcf3622e727669
+- conda: https://prefix.dev/brads-forge/linux-64/copilot-cli-1.0.127-h81b34b9_1.conda
+  sha256: 929e034560e867f81039a806089f4a4ee5416a28136a226290f6a00d29a98381
+  md5: b3fcc83685237b13872fbbfd2ce50ed2
   license: LicenseRef-GitHub-PreRelease
   run_exports: {}
-  size: 173974559
-  timestamp: 1797278206401
+  size: 172672760
+  timestamp: 1797371803833
 - conda: https://prefix.dev/brads-forge/linux-64/deno-2.9.9-h81b34b9_4.conda
   sha256: 47fbc7e5ddf0b44320fa2c185b48de25eb6500710e38463f795219fa234c8776
   md5: 95de5d1992d80d102d4e65b158394485
